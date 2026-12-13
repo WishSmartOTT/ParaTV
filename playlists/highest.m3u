@@ -692,6 +692,12 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="M6International.fr@SD",M6 International
 https://allinonereborn2.online/xc/index.php?id=356133
+#EXTINF:-1 tvg-id="T18.fr@HD",T18
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/t18/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TVAlsaceInternational.fr@HD",TV Alsace International
+https://tvs.kasumay.international/hls/radioalsaceintl.m3u8
+#EXTINF:-1 tvg-id="MCMTop.fr@SD",MCM Top (576p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
 #EXTINF:-1 tvg-id="Sud1ere.fr@SD",Sud1ere
 https://edge20.vedge.infomaniak.com/livecast/ik:33dm08/manifest.m3u8
 #EXTINF:-1 tvg-id="AirConnectTV.fr@SD",Air Connect TV (576p)
