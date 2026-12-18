@@ -700,5 +700,7 @@ https://tvs.kasumay.international/hls/radioalsaceintl.m3u8
 http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
 #EXTINF:-1 tvg-id="Sud1ere.fr@SD",Sud1ere
 https://edge20.vedge.infomaniak.com/livecast/ik:33dm08/manifest.m3u8
+#EXTINF:-1 tvg-id="TCMCinema.fr@SD",TCM Cinema
+http://edge01.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
 #EXTINF:-1 tvg-id="AirConnectTV.fr@SD",Air Connect TV (576p)
 https://tv.airconnectradio.com/live.m3u8
