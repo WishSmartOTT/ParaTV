@@ -753,5 +753,7 @@ http://edge01.cdn.omxx.net/live/fr/fr/unit/tmc/index.m3u8
 http://edge01.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8
 #EXTINF:-1 tvg-id="RMCStory.fr@SD",RMC Story
 http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_story/index.m3u8
+#EXTINF:-1 tvg-id="WarnerTV.fr@SD",Warner TV
+http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
 #EXTINF:-1 tvg-id="M6.fr@SD",M6
 http://edge01.cdn.omxx.net/live/fr/fr/unit/m6_international/index.m3u8
